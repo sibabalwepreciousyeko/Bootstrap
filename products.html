@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everything Denim</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-img-top {
+      height: 300px;
+      object-fit: cover;
+      object-position: center;
+      border-top-left-radius: 0.5rem;
+      border-top-right-radius: 0.5rem;
+    }
+
+    .card-body {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .card-img-top {
+        height: 220px;
+      }
+    }
+  </style>
+  
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="container text-center my-5">
+    <h1 class="display-5 fw-bold text-primary">EVERYTHING DENIM</h1>
+    <p class="text-secondary">Trendy and timeless denim looks for every occasion</p>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-info shadow-sm mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bolder" href="#">Denim Shop</a>
+
+      <!-- Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">index</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link disabled" aria-disabled="true">Disabled</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PRODUCTS SECTION -->
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- PRODUCT 1 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSry6U6TEiabpIW5mFayyU1GJQ7CoEaLlB3zo6UQ16DRy69pw4SxGcV0vL4pBmRlqCEjC6bI7EOYBnMcfzsLdvcVi5zZO--YAiCuWh9hu6o38pA6-MDpzKU&usqp=CAc"
+            class="card-img-top" alt="Flare Leg Denim Jean">
+          <div class="card-body text-center">
+            <h5 class="card-title">Flare Leg Denim Jean</h5>
+            <p class="card-text">R137.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS873sR5R1fg-9psFgDaD6XmzWyIpF5gDCrEqhuTv1C1LTbcQ5B-T_tFr_sZeJKQabJypxaTFAjclmV9PhRy-3Kzm-2i3w62_uJmUuYC9KlLlb9BV0hs3ZY&usqp=CAc"
+            class="card-img-top" alt="Loose Fit Pocketed Jeans">
+          <div class="card-body text-center">
+            <h5 class="card-title">Loose Fit Pocketed Jeans</h5>
+            <p class="card-text">R358.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://img.ltwebstatic.com/images3_pi/2025/03/28/19/174314824902d1d9bb2fba77e4dc97cfe606ab4bbc_thumbnail_560x.webp"
+            class="card-img-top" alt="Retro Boho Jeans">
+          <div class="card-body text-center">
+            <h5 class="card-title">Retro Boho Jeans</h5>
+            <p class="card-text">R419.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://img.ltwebstatic.com/v4/j/pi/2025/10/20/2c/1760944914a5ad8616fd3dc3c2842e9cc0d24e518f_thumbnail_560x.webp"
+            class="card-img-top" alt="Distressed Hem Patchwork Denim Jean">
+          <div class="card-body text-center">
+            <h5 class="card-title">Distressed Hem Patchwork Denim Jean</h5>
+            <p class="card-text">R349.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 5 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT3ZPpV0TjIV0faAONB4GEwHhU9eISs-7Q5p-lhorr6MqW5UXzLWR8YC_YjV6W3BDP7BgvYWsjgEAGY13F7o4Gk0dyBIK4e0O9PFuDBSjk02RAi8kylfZJ9OAvd2zsaw7p41pxq1w&usqp=CAc"
+            class="card-img-top" alt="Y2K Freyed Mini Denim Jean Skirt">
+          <div class="card-body text-center">
+            <h5 class="card-title">Y2K Freyed Mini Denim Jean Skirt</h5>
+            <p class="card-text">R360.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 6 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTK58zjOTITlvhUNpXySW2eLH121O0xRLJCM38pkj7ol5lX7TJVCQiedmXVg_KXy46wDBHODadpSq8zQF7C3yMxuQRqxUZ6-fdqVcswmIcn2OYJ20EhE6Bv&usqp=CAc"
+            class="card-img-top" alt="Wide Strap Button Packet Jean Sun dress">
+          <div class="card-body text-center">
+            <h5 class="card-title">Wide Strap Button Packet Jean Sun Dress</h5>
+            <p class="card-text">R299.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 7 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQZRO_YC04Q-E4TCY_qjSOlW8s7kRz4VGD9lLUdYPHIfM1778ptEs0eB893VvX295IZpfz0-Okkiy_TJ8Uhq1RsYO5hwv5PZfgvSTUZADkBiXdK3Eeou4lB9NkPbup42bEnw4B1og&usqp=CAc"
+            class="card-img-top" alt="Dark Wash Denim & Mesh Patchwork A-Line">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dark Wash Denim & Mesh Patchwork A-Line</h5>
+            <p class="card-text">R348.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCT 8 -->
+      <div class="col-md-3">
+        <div class="card shadow-sm border-0">
+          <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSgegjkINfMpLhlU_0yNiva9UT-i4HeCGIK1Mx_y_v6bdu_g6PjDJQ6KMoTb2F2VXljJQUFKsqRB4VYrkTJxH4WDW5Ouv9xUYdTNREoFdJ-cYfXThEGCQtesjGpZXs5nGAlPz6aMg&usqp=CAc"
+            class="card-img-top" alt="Blue Color Denim Dress">
+          <div class="card-body text-center">
+            <h5 class="card-title">Blue Color Denim Dress</h5>
+            <p class="card-text">R348.00</p>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+</body>
+</html>
